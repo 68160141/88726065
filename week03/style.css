@@ -1,0 +1,86 @@
+
+/* รีเซ็ต box model ให้ทุก element */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 1rem;
+  background-color: #f7f6f6;
+  margin: 0;
+}
+
+/* หัวข้อทั้งเว็บใช้ร่วมกัน */
+.site-title {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.site-title-A {
+  color: #e96ee5;
+}
+
+.site-title-B {
+  color: #c04bbd;
+}
+
+/* ไม่ทำงานกับลิงก์ในเมนู เพราะ .menu a:hover เฉพาะเจาะจงกว่า */
+a:hover {
+  color: orange;
+}
+
+/* เมนูเรียงแนวนอนด้วย Flexbox */
+.menu {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+.menu a {
+  color: #8a1f86;
+  text-decoration: none;
+  background-color: #f2b3f4;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* เปลี่ยนสีเมื่อ hover และ focus (ใช้คีย์บอร์ด) */
+.menu a:hover,
+.menu a:focus {
+  color: #ffffff;
+  background-color: #e96ee5;
+}
+
+/* การ์ดทักษะ: ขึ้นบรรทัดใหม่เมื่อจอแคบ */
+.skill-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 16px;
+}
+
+/* ทุกการ์ดกว้างเท่ากัน ขั้นต่ำ 150px */
+.skill-card {
+  flex: 1 1 150px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.img-name {
+  display: block;
+  max-width: 100%;
+  margin: 16px auto;
+}
+
+.copy-name {
+  margin: 0;
+  padding: 16px;
+  text-align: center;
+  background-color: #c4c4c4;
+}
